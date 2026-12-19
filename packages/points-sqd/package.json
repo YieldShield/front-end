@@ -14,7 +14,7 @@
   "dependencies": {
     "@subsquid/evm-processor": "^1.31.0",
     "@yieldshield/points-core": "file:../points-core",
-    "viem": "^2.58.10"
+    "viem": "^2.58.13"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
