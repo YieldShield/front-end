@@ -79,6 +79,7 @@
     "ws@7": "7.5.14",
     "@vanilla-extract/css": {
       "css-what": "8.1.0"
-    }
+    },
+    "es-toolkit@<1.53.1": "1.54.0"
   }
 }
